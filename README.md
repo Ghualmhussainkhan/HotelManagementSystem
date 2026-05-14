@@ -54,3 +54,15 @@ Open project in NetBeans IDE
 Build the project
 Run Main.java
 
+📸 Project Background
+
+<img width="1536" height="1024" alt="ChatGPT Image May 14, 2026, 12_20_02 PM" src="https://github.com/user-attachments/assets/4dd51d1c-d60a-4c92-80fd-8ee98922dff5" />
+
+Project Dashboard
+
+<img width="770" height="479" alt="image" src="https://github.com/user-attachments/assets/64e31914-08eb-4acd-980c-c5ba7456db9f" />
+
+Finnal Look
+
+<img width="1920" height="1046" alt="image" src="https://github.com/user-attachments/assets/cf0da6f9-7dd0-4979-9f9b-dbb839b5b41d" />
+
